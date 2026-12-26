@@ -15,7 +15,7 @@ const Navbar = () => {
     <div className ='navbar'>
       <div className="nav-logo">
         <img src={logo} alt=""/>
-        <p>SHOPPERSTOP</p>
+        <p>ShopCart</p>
       </div>
       <ul className="nav-menu">
         {/* we will use a ternary operator */}

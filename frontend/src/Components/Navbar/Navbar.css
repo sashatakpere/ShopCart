@@ -9,6 +9,11 @@
     align-items: center;
     gap:10px;
 }
+.nav-logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
 .nav-logo p{
     color: #171717;
     font-size: 38px;
